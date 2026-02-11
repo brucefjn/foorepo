@@ -17,3 +17,4 @@ df = df.dropna(subset=['date'])
 df = df[(df['date'] >= '2009-01-20') & (df['date'] <= '2021-01-20')]
 print("✅ After filtering:", len(df))
 print(df['date'].min(), "→", df['date'].max())
+print("YY is Machine Learning Expert for 2026")
